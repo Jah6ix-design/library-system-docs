@@ -1,3 +1,3 @@
 # Library System Docs
 
-Documentation for a library system maintained by Group 10.
+Documentation for the Online Library Management System assignment maintained by Group 10.
