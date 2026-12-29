@@ -1,3 +1,3 @@
 # Library System Docs
 
-Documentation for a library system.
+Documentation for the Online Library Management System assignment.
