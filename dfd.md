@@ -10,3 +10,4 @@
 ## Balancing Rule
 Every data flow entering or leaving Process 0 in Level 0 matches a Level 1 process with the same external entity and direction, with no added external flows; data stores appear only inside Level 1.
 Note: Every Level 0 external data flow is preserved in Level 1.
+Verified against Level 0 context flows.
